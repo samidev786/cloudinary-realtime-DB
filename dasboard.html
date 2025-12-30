@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1>Welcome,<span id="name"></span></h1>
+    <h2  id="email"></h2>
+    <h2  id="password"></h2>
+    <h2  id="number"></h2>
+    <h2  id="dob"></h2>
+    <img src="" id="img" alt="">
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+<script>
+     const firebaseConfig = {
+    apiKey: "AIzaSyAgWEfuN8gh1FvDIDKwiQEz99yeb10AG3o",
+    authDomain: "ecom-web-9e06e.firebaseapp.com",
+    databaseURL: "https://ecom-web-9e06e-default-rtdb.firebaseio.com",
+    projectId: "ecom-web-9e06e",
+    storageBucket: "ecom-web-9e06e.firebasestorage.app",
+    messagingSenderId: "144239349498",
+    appId: "1:144239349498:web:77cd10354d6691fd8d4343"
+  };
+  firebase.initializeApp(firebaseConfig);
+</script>
+<script src="./dashboard.js"></script>
+</body>
+</html>
